@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "pearlcolors",
+  "version": "${version}",
+  "name": "Pearl Colors",
+  "description": "Colors ender pearls: yours green, enemies' red. Glow, trails, live preview, ModMenu config.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pearlcolors.client.PearlColorsClient"],
+    "modmenu": ["dev.pearlcolors.client.PearlColorsModMenu"]
+  },
+  "mixins": ["pearlcolors.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
